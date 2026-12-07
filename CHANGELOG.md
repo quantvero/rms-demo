@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.3.0 — 2026-12-07
+
+- Role Settings has a Risk Manager role, and that login opens a risk console for trades, risk and trader follow-up.
+
 ## 0.2.0 — 2026-12-07
 
 - P&L Match lists each back-office client code and trader code, with the trader it maps to.
