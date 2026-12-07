@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.3.1 — 2026-12-07
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.3.0 — 2026-12-07
 
 - Role Settings has a Risk Manager role, and that login opens a risk console for trades, risk and trader follow-up.

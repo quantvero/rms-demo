@@ -1,6 +1,6 @@
 # Quantvero RMS — live demo
 
-**[Open the demo →](https://quantvero.github.io/rms-demo/)** · version 0.3.0 · updated 2026-12-07
+**[Open the demo →](https://quantvero.github.io/rms-demo/)** · version 0.3.1 · updated 2026-12-07
 
 A risk management system for an Indian F&O trading desk: live positions and Greeks, VaR and gap stress, per-trader
 drawdown and margin limits, notes-based daily P&L with exchange settlement, broker reconciliation, a hedge report with
