@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.5.2 — 2026-12-08
+
+- P&L match > code map: columns now run CP code, broker, trader code per exchange (NSE, BSE; MCX when present), then RMS trader; each code is placed by the trades it actually carries, shows whether the back-office file and RMS each report it (hover for the detail), and a per-broker code legend fills itself as new codes appear.
+
 ## 0.5.1 — 2026-12-08
 
 - Risk > SPAN Wings: hover tips on every figure, column and tag, a sidebar tip for the tab, and a 'How to read & decide' panel (which pick to take when, expiry-day wings, file price vs live, gap to the broker's margin).
