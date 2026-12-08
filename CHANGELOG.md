@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.6.0 — 2026-12-08
+
+- Trading > Trade Analytics: each trader's daily P&L split by greek (delta, gamma, vega, theta, vanna, vomma, basis) plus same-day trades, with a verdict, the loss-pattern checks (adding to a losing position, left tail, pair hedge vs beta, short calls in a trend, overnight gap, size in drawdown), risk and payoff curves at the close, a day view of 30-minute positioning with timed fills, and a desk watch that flags the pattern early. Tooltips on every figure.
+
 ## 0.5.2 — 2026-12-08
 
 - P&L match > code map: columns now run CP code, broker, trader code per exchange (NSE, BSE; MCX when present), then RMS trader; each code is placed by the trades it actually carries, shows whether the back-office file and RMS each report it (hover for the detail), and a per-broker code legend fills itself as new codes appear.
