@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.5.0 — 2026-12-08
+
+- Risk > SPAN Wings: each account's open index book is margined on the exchange's SPAN file, with the long wings the desk could add (2%, 4% or 6% beyond every unprotected short), their cost, the margin they free and the exact contracts to buy; a trader sees only their own account.
+
 ## 0.4.0 — 2026-12-08
 
 - P&L & Performance opens with a banner listing days whose contract note is short or not yet received, and each trader's row is marked with his provisional days.
