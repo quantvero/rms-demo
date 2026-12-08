@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.5.1 — 2026-12-08
+
+- Risk > SPAN Wings: hover tips on every figure, column and tag, a sidebar tip for the tab, and a 'How to read & decide' panel (which pick to take when, expiry-day wings, file price vs live, gap to the broker's margin).
+
 ## 0.5.0 — 2026-12-08
 
 - Risk > SPAN Wings: each account's open index book is margined on the exchange's SPAN file, with the long wings the desk could add (2%, 4% or 6% beyond every unprotected short), their cost, the margin they free and the exact contracts to buy; a trader sees only their own account.
