@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.8.1 — 2026-12-09
+
+- The Firm button on P&L & Performance is the admin's only; Role Settings no longer lists the merged Performance Analytics tab as a separate row.
+- The Risk Manager's Overview loads from its own data, so unticking Traders no longer blanks it; the trader picker follows the Trader Terminal tick and the header index ticker shows on the risk desk.
+
 ## 0.8.0 — 2026-12-09
 
 - Risk managers have their own portal with a sign-in page of their own; the admin desk now signs in admins only.
@@ -30,7 +35,7 @@ All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
 ## 0.4.0 — 2026-12-08
 
-- P&L & Performance opens with a banner listing days whose contract note is short or not yet received, and each trader's row is marked with his provisional days.
+- P&L & Performance opens with a banner listing days whose contract note is short or not yet received, and each trader's row is marked with their provisional days.
 - Alerts are tiered: live risk alerts are raised only after the condition has held for a few minutes and close only after it has been clear for 15 minutes (one alert per episode, not one every few minutes); a giveback is critical only on a real loss; monthly reconciliation problems must persist 24 hours before they alert; a failed back-office sync retries itself and alerts only after a full day of failures, as a warning.
 - Action Center: one Slack post per problem (no escalation for an alert already posted, 'fixed itself' only for alerts that reached Slack); a successful auto-heal repair no longer raises an alert; rows nobody can act on close by themselves; the header shows the share of alerts handled automatically over the last 7 days.
 - A broker account that changed hands is marked provisional only for the trader who held it on that date.
