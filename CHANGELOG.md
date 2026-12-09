@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.8.0 — 2026-12-09
+
+- Risk managers have their own portal with a sign-in page of their own; the admin desk now signs in admins only.
+- The Firm view on P&L & Performance now follows Role Settings: a role without Firm Performance sees no Firm button and the firm numbers are refused.
+
 ## 0.7.0 — 2026-12-09
 
 - Access Control shows where each login signs in (a short link per role), and the one-time credentials box includes that link.

@@ -1,6 +1,6 @@
 # Quantvero RMS — live demo
 
-**[Open the demo →](https://quantvero.github.io/rms-demo/)** · version 0.7.0 · updated 2026-12-09
+**[Open the demo →](https://quantvero.github.io/rms-demo/)** · version 0.8.0 · updated 2026-12-09
 
 A risk management system for an Indian F&O trading desk: live positions and Greeks, VaR and gap stress, per-trader
 drawdown and margin limits, notes-based daily P&L with exchange settlement, broker reconciliation, a hedge report with
@@ -8,7 +8,7 @@ recommended hedges, a correlation studio, an alert engine with an action center,
 system itself.
 
 The demo runs a **fictional desk, "Northwind Derivatives"**: made-up traders, brokers, codes and trades. Every number
-on screen was computed by the real RMS engine from those made-up inputs (180 recorded views). It is read-only:
+on screen was computed by the real RMS engine from those made-up inputs (182 recorded views). It is read-only:
 anything that would change data says so.
 
 ## What you can try
