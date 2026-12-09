@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.7.0 — 2026-12-09
+
+- Access Control shows where each login signs in (a short link per role), and the one-time credentials box includes that link.
+- Expiry-day options: when the exchange file puts the index's final settlement level in an expiring option's settlement field and its underlying field differs by a few rupees, the option is now valued at its intrinsic value (₹0 out of the money) instead of at the index level. The max-drawdown carried figure is now recomputed from the current booked P&L, so a corrected past day clears it the same day.
+
 ## 0.6.0 — 2026-12-08
 
 - Trading > Trade Analytics: each trader's daily P&L split by greek (delta, gamma, vega, theta, vanna, vomma, basis) plus same-day trades, with a verdict, the loss-pattern checks (adding to a losing position, left tail, pair hedge vs beta, short calls in a trend, overnight gap, size in drawdown), risk and payoff curves at the close, a day view of 30-minute positioning with timed fills, and a desk watch that flags the pattern early. Tooltips on every figure.
