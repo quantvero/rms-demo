@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.10.1 — 2026-12-10
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.10.0 — 2026-12-10
 
 - Portfolio VaR shows its formula and, per trader, the working (spot, past days, move at VaR, Expected Shortfall, biggest legs).
