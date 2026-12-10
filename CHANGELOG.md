@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.9.0 — 2026-12-10
+
+- Risk > SPAN Wings: an account the back office does not carry is read from the broker's own web login and gets its own card; every card is titled trader and broker account, with where its positions came from and when; a contents list beside the cards jumps to each one.
+
 ## 0.8.2 — 2026-12-10
 
 - Risk > SPAN Wings: an account the back office reports under two codes (an old and a new code of the same broker) is one card, its legs together and its margin counted once, with both codes in the header; no book is left out by default.
