@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.9.2 — 2026-12-10
+
+- Delta Neutral: a trader's second broker account (web-login book) now counts in net delta and the hedge; an older snapshot is used as the start-of-day book with expired contracts dropped and its time shown.
+
 ## 0.9.1 — 2026-12-10
 
 - Risk > SPAN Wings: the contents list stays in view while the page scrolls, a clicked entry stays marked, and a desk without the web-login account shows no line for it.
