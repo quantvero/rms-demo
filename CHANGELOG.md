@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.9.3 — 2026-12-10
+
+- Updated Risk desk and trader screens.
+- Updated Risk desk screens.
+
 ## 0.9.2 — 2026-12-10
 
 - Delta Neutral: a trader's second broker account (web-login book) now counts in net delta and the hedge; an older snapshot is used as the start-of-day book with expired contracts dropped and its time shown.
