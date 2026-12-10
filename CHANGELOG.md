@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.8.2 — 2026-12-10
+
+- Risk > SPAN Wings: an account the back office reports under two codes (an old and a new code of the same broker) is one card, its legs together and its margin counted once, with both codes in the header; no book is left out by default.
+
 ## 0.8.1 — 2026-12-09
 
 - The Firm button on P&L & Performance is the admin's only; Role Settings no longer lists the merged Performance Analytics tab as a separate row.
