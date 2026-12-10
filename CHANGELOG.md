@@ -2,6 +2,12 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.10.0 — 2026-12-10
+
+- Portfolio VaR shows its formula and, per trader, the working (spot, past days, move at VaR, Expected Shortfall, biggest legs).
+- Trader risk summary has a ₹ Full / Cr·L switch so amounts read as ₹70 Cr.
+- Portfolio VaR is each trader's own 1-day 99% VaR: legs add up to it, and indices move together in every scenario.
+
 ## 0.9.3 — 2026-12-10
 
 - Updated Risk desk and trader screens.
