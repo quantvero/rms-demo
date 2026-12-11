@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.11.0 — 2026-12-11
+
+- Portfolio VaR also shows as a % of the trader's assigned margin.
+
 ## 0.10.4 — 2026-12-11
 
 - Updated Risk desk and trader screens.
