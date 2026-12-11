@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.12.1 — 2026-12-11
+
+- The weekly full P&L rebuild finishes in one evening: contract-note text is cached and new notes are read by three worker processes.
+
 ## 0.12.0 — 2026-12-11
 
 - Auto-heal checks that every portal answers within 10 seconds and is not stalled on memory, and that the weekly rebuild is current; before any restart it saves a thread dump and names the code the process was stuck in.
