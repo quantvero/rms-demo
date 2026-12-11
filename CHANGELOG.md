@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.12.0 — 2026-12-11
+
+- Auto-heal checks that every portal answers within 10 seconds and is not stalled on memory, and that the weekly rebuild is current; before any restart it saves a thread dump and names the code the process was stuck in.
+- Admin console no longer freezes during the weekly full-history P&L rebuild: the rebuild runs in its own process after market hours, with its own memory budget, and waits for any running daily build.
+
 ## 0.11.0 — 2026-12-11
 
 - Portfolio VaR also shows as a % of the trader's assigned margin.
