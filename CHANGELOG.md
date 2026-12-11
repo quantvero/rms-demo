@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.10.4 — 2026-12-11
+
+- Updated Risk desk and trader screens.
+
 ## 0.10.3 — 2026-12-10
 
 - Expired option legs carry no VaR after the close, and after-hours risk uses the index's last real price.
