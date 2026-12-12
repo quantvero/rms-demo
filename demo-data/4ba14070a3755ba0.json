@@ -1,0 +1,1 @@
+{"allowed":["dashboard","daily-pl","brokerage","daily-mtm","trading-holidays","positions","margin","risk","risk-mgmt","risk-audit","span-wings","trade-analytics","trade-analysis","trade-analysis-v2","trader-analysis-v3","open-positions","payoff","assignment-cases","alerts","research","investor-brain"],"denied":[],"role":"trader"}
