@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.12.2 — 2026-12-12
+
+- The weekly full P&L rebuild now runs on Saturdays the server is on, in its own process; a missed Saturday carries forward to the next, so trading days never carry its load.
+
 ## 0.12.1 — 2026-12-11
 
 - The weekly full P&L rebuild finishes in one evening: contract-note text is cached and new notes are read by three worker processes.
