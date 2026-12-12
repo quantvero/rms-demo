@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.12.3 — 2026-12-12
+
+- Database maintenance can no longer freeze the portals: live-price reads wait at most 5 seconds for a table lock, then show the last pulled prices.
+
 ## 0.12.2 — 2026-12-12
 
 - The weekly full P&L rebuild now runs on Saturdays the server is on, in its own process; a missed Saturday carries forward to the next, so trading days never carry its load.
