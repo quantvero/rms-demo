@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.13.0 — 2026-12-14
+
+- Daily P&L holds a contract note that arrives more than a week after its trade date and adds trades to a day that is already booked, and raises an alert naming its trades, until someone releases it.
+
 ## 0.12.3 — 2026-12-12
 
 - Database maintenance can no longer freeze the portals: live-price reads wait at most 5 seconds for a table lock, then show the last pulled prices.
