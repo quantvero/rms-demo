@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.14.0 — 2026-12-14
+
+- Strategy Flowchart: a Download PDF button saves the page as a PDF, with every section, page numbers, clickable section links and the build time in the footer.
+
 ## 0.13.1 — 2026-12-14
 
 - Updated Risk desk screens.
