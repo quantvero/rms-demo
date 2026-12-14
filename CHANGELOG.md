@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.13.1 — 2026-12-14
+
+- Updated Risk desk screens.
+
 ## 0.13.0 — 2026-12-14
 
 - Daily P&L holds a contract note that arrives more than a week after its trade date and adds trades to a day that is already booked, and raises an alert naming its trades, until someone releases it.
