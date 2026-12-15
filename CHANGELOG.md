@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.16.0 — 2026-12-15
+
+- Internal improvements.
+- A broker price sent in paise no longer creates false losses or gains in day P&L, drawdown, giveback or option-leg checks, before the open or when the broker's totals drift a little from its legs.
+
 ## 0.15.0 — 2026-12-15
 
 - Improve RMS tab in the Action Center: alert families of the last 30 days ranked by how often they needed a person, with the main cause, the permanent fix, what the desk did when closing them, and a status and note per family.
