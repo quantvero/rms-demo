@@ -2,6 +2,15 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.15.0 — 2026-12-15
+
+- Improve RMS tab in the Action Center: alert families of the last 30 days ranked by how often they needed a person, with the main cause, the permanent fix, what the desk did when closing them, and a status and note per family.
+- Every alert now reads as four plain lines (Issue, Cause, Action, Owner) with a Copy button to paste it to whoever has to act; the full original text stays under Full detail, and Slack posts use the same short form.
+
+## 0.14.1 — 2026-12-15
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.14.0 — 2026-12-14
 
 - Strategy Flowchart: a Download PDF button saves the page as a PDF, with every section, page numbers, clickable section links and the build time in the footer.
