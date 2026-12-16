@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.16.4 — 2026-12-16
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.16.3 — 2026-12-15
 
 - Updated Risk desk and trader screens.
