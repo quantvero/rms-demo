@@ -1,13 +1,13 @@
 # Quantvero RMS — live demo
 
 [![Latest release](https://img.shields.io/github/v/release/quantvero/rms-demo?label=release)](https://github.com/quantvero/rms-demo/releases)
-[![Releases](https://img.shields.io/badge/releases-51-2ea043)](CHANGELOG.md)
+[![Releases](https://img.shields.io/badge/releases-52-2ea043)](CHANGELOG.md)
 [![Last update](https://img.shields.io/github/last-commit/quantvero/rms-demo/main?label=last%20update)](https://github.com/quantvero/rms-demo/commits/main)
 
 **[Open the demo →](https://quantvero.github.io/rms-demo/)** · **[What's new](#whats-new)** ·
 **[Changelog](CHANGELOG.md)** · **[All releases](https://github.com/quantvero/rms-demo/releases)**
 
-Version 0.19.3 · updated 28 Dec 2026 · 51 releases since 3 Dec 2026
+Version 0.20.0 · updated 28 Dec 2026 · 52 releases since 3 Dec 2026
 
 A risk management system for an Indian F&O trading desk: live positions and Greeks, VaR and gap stress, per-trader
 drawdown and margin limits, notes-based daily P&L with exchange settlement, broker reconciliation, a hedge report with
@@ -20,6 +20,12 @@ anything that would change data says so.
 
 ## What's new
 
+### [v0.20.0](https://github.com/quantvero/rms-demo/releases/tag/v0.20.0) · 28 Dec 2026
+
+- A firm-wide VaR alert watches every open position together against firm capital, with warning and critical levels in Settings.
+- P&L & Performance has a period picker (financial year, calendar year, since start), a by-year table, margin used with return on margin used, and a per-trade win rate.
+- Internal improvements.
+
 ### [v0.19.3](https://github.com/quantvero/rms-demo/releases/tag/v0.19.3) · 28 Dec 2026
 
 - Demo rebuilt from the current RMS code.
@@ -28,11 +34,7 @@ anything that would change data says so.
 
 - Demo rebuilt from the current RMS code.
 
-### [v0.19.1](https://github.com/quantvero/rms-demo/releases/tag/v0.19.1) · 28 Dec 2026
-
-- Broker accounts: when a broker asks for a new password, the live refresh pauses its logins and the account shows the step that restores it.
-
-Earlier: [v0.19.0](https://github.com/quantvero/rms-demo/releases/tag/v0.19.0) (21 Dec) · [v0.18.1](https://github.com/quantvero/rms-demo/releases/tag/v0.18.1) (17 Dec) · [v0.18.0](https://github.com/quantvero/rms-demo/releases/tag/v0.18.0) (17 Dec) · [v0.17.7](https://github.com/quantvero/rms-demo/releases/tag/v0.17.7) (16 Dec) · [v0.17.6](https://github.com/quantvero/rms-demo/releases/tag/v0.17.6) (16 Dec) · [v0.17.5](https://github.com/quantvero/rms-demo/releases/tag/v0.17.5) (16 Dec) · [v0.17.4](https://github.com/quantvero/rms-demo/releases/tag/v0.17.4) (16 Dec) · [v0.17.3](https://github.com/quantvero/rms-demo/releases/tag/v0.17.3) (16 Dec) · [v0.17.2](https://github.com/quantvero/rms-demo/releases/tag/v0.17.2) (16 Dec) · [v0.17.1](https://github.com/quantvero/rms-demo/releases/tag/v0.17.1) (16 Dec) · [v0.17.0](https://github.com/quantvero/rms-demo/releases/tag/v0.17.0) (16 Dec) · [v0.16.4](https://github.com/quantvero/rms-demo/releases/tag/v0.16.4) (16 Dec) · …
+Earlier: [v0.19.1](https://github.com/quantvero/rms-demo/releases/tag/v0.19.1) (28 Dec) · [v0.19.0](https://github.com/quantvero/rms-demo/releases/tag/v0.19.0) (21 Dec) · [v0.18.1](https://github.com/quantvero/rms-demo/releases/tag/v0.18.1) (17 Dec) · [v0.18.0](https://github.com/quantvero/rms-demo/releases/tag/v0.18.0) (17 Dec) · [v0.17.7](https://github.com/quantvero/rms-demo/releases/tag/v0.17.7) (16 Dec) · [v0.17.6](https://github.com/quantvero/rms-demo/releases/tag/v0.17.6) (16 Dec) · [v0.17.5](https://github.com/quantvero/rms-demo/releases/tag/v0.17.5) (16 Dec) · [v0.17.4](https://github.com/quantvero/rms-demo/releases/tag/v0.17.4) (16 Dec) · [v0.17.3](https://github.com/quantvero/rms-demo/releases/tag/v0.17.3) (16 Dec) · [v0.17.2](https://github.com/quantvero/rms-demo/releases/tag/v0.17.2) (16 Dec) · [v0.17.1](https://github.com/quantvero/rms-demo/releases/tag/v0.17.1) (16 Dec) · [v0.17.0](https://github.com/quantvero/rms-demo/releases/tag/v0.17.0) (16 Dec) · …
 
 Every release is in **[CHANGELOG.md](CHANGELOG.md)** and on the **[Releases](https://github.com/quantvero/rms-demo/releases)** page.
 
@@ -63,5 +65,5 @@ to run RMS for your own desk, open an issue on this repository.
 
 ## Changelog
 
-51 releases since 3 Dec 2026, newest first, in [CHANGELOG.md](CHANGELOG.md) (also on the
+52 releases since 3 Dec 2026, newest first, in [CHANGELOG.md](CHANGELOG.md) (also on the
 [Releases](https://github.com/quantvero/rms-demo/releases) page). The demo is rebuilt from the current code with every release.

@@ -2,6 +2,12 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.20.0 — 2026-12-28
+
+- A firm-wide VaR alert watches every open position together against firm capital, with warning and critical levels in Settings.
+- P&L & Performance has a period picker (financial year, calendar year, since start), a by-year table, margin used with return on margin used, and a per-trade win rate.
+- Internal improvements.
+
 ## 0.19.3 — 2026-12-28
 
 - Demo rebuilt from the current RMS code.
