@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.19.1 — 2026-12-28
+
+- Broker accounts: when a broker asks for a new password, the live refresh pauses its logins and the account shows the step that restores it.
+
 ## 0.19.0 — 2026-12-21
 
 - Risk: new per-trader alert 'VaR over accumulated profit' - a trader's 1-day 99% VaR is checked against all the profit they have made (all-time P&L after charges plus open P&L); no profit with open risk is a breach. Shown on the VaR breakdown for admin and trader.
