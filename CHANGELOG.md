@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.20.2 — 2026-12-28
+
+- Internal improvements.
+
 ## 0.20.1 — 2026-12-28
 
 - Internal improvements.
