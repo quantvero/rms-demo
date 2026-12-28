@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.19.2 — 2026-12-28
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.19.1 — 2026-12-28
 
 - Broker accounts: when a broker asks for a new password, the live refresh pauses its logins and the account shows the step that restores it.
