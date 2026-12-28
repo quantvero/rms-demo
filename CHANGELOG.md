@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.19.3 — 2026-12-28
+
+- Demo rebuilt from the current RMS code.
+
 ## 0.19.2 — 2026-12-28
 
 - Demo rebuilt from the current RMS code.
