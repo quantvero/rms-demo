@@ -2,6 +2,15 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.19.0 — 2026-12-21
+
+- Risk: new per-trader alert 'VaR over accumulated profit' - a trader's 1-day 99% VaR is checked against all the profit they have made (all-time P&L after charges plus open P&L); no profit with open risk is a breach. Shown on the VaR breakdown for admin and trader.
+- Overnight risk: VaR now runs to the next session's close (weekend and holiday decay counted), replays every past day once, moves option IV with India VIX and starts from exchange settlement prices; the payoff chart shows the real spot, an exact curve, the max loss from tonight's value, an unlimited-loss flag, the next-close curve and the 99% move band; new unlimited-loss, max-loss and risk-jump alerts; a daily VaR backtest with the Basel traffic light.
+- Internal improvements.
+- Stock prices: daily stock closes are current again for VaR history and spot lookups (they had stopped in May), history is kept adjusted for splits and bonuses, and an unadjusted corporate action can no longer show up as a market crash in VaR.
+- Alerts now judge the pull that just landed: the scheduler marks a pull complete before the alert pass, so VaR and loss alerts are no longer up to 30 minutes stale.
+- Action Center: a repeating problem now shows as one alert per day with a repeat count, and Silence today holds until the day ends.
+
 ## 0.18.1 — 2026-12-17
 
 - Internal improvements.
