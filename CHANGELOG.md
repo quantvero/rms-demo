@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.20.1 — 2026-12-28
+
+- Internal improvements.
+- Reconciliation: a contract note uploaded before a weekend or holiday is found on the first check, and the note-missing alert waits for the full folder search.
+
 ## 0.20.0 — 2026-12-28
 
 - A firm-wide VaR alert watches every open position together against firm capital, with warning and critical levels in Settings.
