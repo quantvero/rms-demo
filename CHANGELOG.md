@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.24.1 — 2026-12-29
+
+- Portfolio Lab: one tab bar with shared filters; What-if and Optimiser merged into one tab with per-pod sliders, an efficient frontier and a before/after impact view; Firm VaR adds a contribution waterfall and a pod correlation heatmap; Greeks adds an exposure matrix and a payoff curve; Liquidity adds an exit ladder and status per leg; Scenarios add severity cards and a pods-by-events table.
+
 ## 0.24.0 — 2026-12-29
 
 - Portfolio Lab: hover or tap any column header or tile for a plain-words explanation of the figure.
