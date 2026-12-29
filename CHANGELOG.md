@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.24.0 — 2026-12-29
+
+- Portfolio Lab: hover or tap any column header or tile for a plain-words explanation of the figure.
+
 ## 0.23.0 — 2026-12-29
 
 - Portfolio Lab: pod statistics, firm and rest-of-day VaR, Greeks, liquidity, vol surface, stress scenarios, research against backtests, what-if and a suggested margin split.
