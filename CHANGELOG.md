@@ -2,6 +2,12 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.23.0 — 2026-12-29
+
+- Portfolio Lab: pod statistics, firm and rest-of-day VaR, Greeks, liquidity, vol surface, stress scenarios, research against backtests, what-if and a suggested margin split.
+- Trader view: a Risk depth tab with the trader's own Greeks by strike and expiry, liquidity, named shocks and rest-of-day VaR.
+- Demo: open positions roll to a live contract month, and a fictional market history now feeds VaR, Greeks, the vol surface and the Research page.
+
 ## 0.22.0 — 2026-12-29
 
 - Internal improvements.
