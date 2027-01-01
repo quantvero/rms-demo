@@ -2,6 +2,10 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.25.0 — 2027-01-01
+
+- Internal improvements.
+
 ## 0.24.2 — 2026-12-29
 
 - Portfolio Lab: every What-if and Optimiser tile, pod row, candidate field and button now explains itself on hover, with the tile's own before-to-after reading.
