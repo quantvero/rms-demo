@@ -2,6 +2,11 @@
 
 All notable changes to Quantvero RMS, newest first. Versions follow semver.
 
+## 0.26.0 — 2027-01-01
+
+- Trader Analysis: a second AI model re-checks every number in each assessment and the page shows what it found.
+- Trader Analysis: when the main AI model is unavailable, a second model writes the assessment and the page names which one did.
+
 ## 0.25.0 — 2027-01-01
 
 - Internal improvements.
